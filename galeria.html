@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="/PA2SANDRO-main/Imagenes/polo.png" type="image/x-icon">
+     <style>
+          
+          #titulo {
+   
+            color: rgb(0, 0, 0);
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            font-size: 70px;
+            margin-top: 130px;
+            margin-bottom: 0px;
+            text-shadow: 2px 2px 10px black;
+            transform: skew(-10deg);
+        }
+            #productos {
+                display: flex;
+                justify-content: center;
+                margin-top: 20px;
+            }
+
+            #productos ul {
+                list-style: none;
+                display: flex;
+                gap: 20px;
+            }
+            
+            #productos ul li a {
+                text-decoration: none;
+                color: rgb(55, 52, 252);
+                font-size: 23px;
+                padding: 10px 20px;
+                border-radius: 5px;
+                transition: background-color 0.3s ease;
+            }
+
+            #productos ul li i {
+                color: rgb(55, 52, 252);
+            }
+            
+            #productos i {
+                color: black;
+            }
+
+
+            #redes{
+
+                  display: flex;
+                  justify-content: center;
+                  gap: 20px;
+                  margin-top: 25px;
+                 }
+                
+                #redes a{
+   
+                  width: 30px;
+                  height: 30px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: white;
+                  font-size: 15px;
+                  background-color: black;
+                  border-radius: 50%;
+                  transition: 0.3s;
+                  text-decoration: none;
+                }
+
+
+                #redes a:hover{
+                  color: rgb(255, 255, 255);
+                  transform: scale(1.2);
+                 }
+            
+#galeria{
+    display: grid;
+
+   grid-template-columns: repeat(3, 1fr);
+
+    gap: 190px;
+
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 60px auto;
+}
+
+.ropa{
+    text-align: center;
+}
+
+.ropa img{
+    width: 100%;
+
+    aspect-ratio: 1/1;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.4);
+
+    transition: 0.4s;
+}
+
+.ropa img:hover{
+
+    filter: brightness(70%);
+
+    transform: scale(1.05);
+}
+
+.ropa p{
+    color: white;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.ropa:hover p {
+    text-shadow: 2px 2px 10px;
+}
+
+#productos ul li a{
+    color: black;
+    text-decoration: none;
+}
+
+#productos ul li i{
+    color: black;
+}
+
+    </style>
+
+</head>
+
+<body>
+    
+
+    <div>
+
+           <div id="titulo"> <h1>ZYON</h1>  
+            </div>
+            
+
+            
+                <div id="productos">
+
+               <ul> 
+
+              <li><i class="fa-solid fa-heart"></i><a href="index.html">Inicio</a></i></li>
+              <li><i class="fa-solid fa-person"></i><a href="nosotros.html">Nosotros</a></i></li>
+               <li><i class="fa-solid fa-blog"></i><a href="blog.html">Blog</a></i></li>
+              <li><i class="fa-solid fa-images"></i><a href="galeria.html">Galeria</a></i></li>
+               <li><i class="fa-solid fa-video"></i><a href="videos.html">Videos</a></i></li>
+               <li><i class="fa-solid fa-phone"></i><a href="contacto.html">Contacto</a></i></li>
+                        
+              </ul>
+                     
+              </div> 
+    </div>
+ 
+         <div id="galeria">
+             
+             <div class="ropa"><img src="Imagenes/numero1.jpg" alt="numero1"> <p>Imagen 1</p></div>
+
+             <div class="ropa"><img src="Imagenes/numero2.jpg" alt="numero2"><p>Imagen 2</p></div>
+             
+             <div class="ropa"><img src="Imagenes/numero3.jpg" alt="numero3"><p>Imagen 3</p></div>
+
+             <div class="ropa"><img src="Imagenes/numero4.jpg" alt="numero4"><p>Imagen 4</p></div>
+
+             <div class="ropa"><img src="Imagenes/numero5.jpg" alt="numero5"><p>Imagen 5</p></div>
+
+             <div class="ropa"><img src="Imagenes/numero6.jpg" alt="numero6"><p>Imagen 6</p></div>
+
+
+
+
+
+
+         </div>
+
+
+
+
+
+
+        <div id="redes">
+                <a href="https://www.twitter.com/ZYON"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/ZYON"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.twitter.com/ZYON"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.tiktok.com/ZYON"><i class="fa-brands fa-tiktok"></i></a>
+                
+
+
+
+            </div>
+
+
+
+
+</body>
+
+</html>
